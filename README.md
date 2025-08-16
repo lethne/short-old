@@ -4,17 +4,7 @@
 
 *Demo* : [https://short-3ud.pages.dev/](https://short-3ud.pages.dev/)
 
-
-### 利用Tencent EdgeOne Pages 部署
-> 未完成，Tencent EdgeOne的KV 存储还在申请中
-
-一键部署：
-
-[![Use EdgeOne Pages to deploy](https://cdnstatic.tencentcs.com/edgeone/pages/deploy.svg)](https://edgeone.ai/pages/new?repository-url=https://github.com/x-dr/short)
-
-
 ### 利用Cloudflare pages部署
-
 
 1. fork本项目
 2. 登录到[Cloudflare](https://dash.cloudflare.com/)控制台.
@@ -65,8 +55,6 @@ curl -X POST -H "Content-Type: application/json" -d '{"url":"https://131213.xyz"
 
 ```
 
-
-
 > response:
 
 ```json
@@ -75,6 +63,3 @@ curl -X POST -H "Content-Type: application/json" -d '{"url":"https://131213.xyz"
   "link": "http://d.131213.xyz/<slug>"
 }
 ```
-
-
-
